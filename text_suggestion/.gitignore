@@ -1,0 +1,18 @@
+*.py[cod]
+assets/external/
+__pycache__/
+.states
+*.db
+.web
+
+.venv/
+
+# Data / artifacts
+corpus.json
+emails.csv
+artifacts/
+reflex.db
+nltk_data/
+
+# VSCode
+.vscode/

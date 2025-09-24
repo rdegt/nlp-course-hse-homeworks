@@ -1,0 +1,8 @@
+# большие данные — не надо слежения
+emails.csv
+corpus.json
+artifacts/*
+*.parquet
+*.pkl
+*.zip
+*.gz
